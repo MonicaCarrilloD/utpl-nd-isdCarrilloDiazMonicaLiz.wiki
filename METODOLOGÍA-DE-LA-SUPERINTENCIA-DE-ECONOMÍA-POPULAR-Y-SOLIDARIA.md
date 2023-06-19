@@ -42,6 +42,7 @@ Que dentro de la segmentación de las cooperativas de ahorro y crédito existen 
 - Segmento 4
 - Segmento 5
 
-
+**CARACTERISTICAS DE LAS COOPERATIVAS DE AHORRO Y CRÉDITO DEL SEGMENTO 1**
+- Son cooperativas con más de 5 millones de activos 
 
 
