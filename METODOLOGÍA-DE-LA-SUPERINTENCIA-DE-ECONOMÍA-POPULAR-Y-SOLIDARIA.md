@@ -34,5 +34,14 @@ Las principales definiciones utilizadas en la operación estadística son las si
 * Punto de atención: canales por los cuales las entidades del sector financiero popular y solidario brindan sus servicios y productos financieros.
 * Estados financieros.- Se define como el documento contable que informa acerca de la situación de la entidad del Sector Financiero Popular y Solidario, presentando sus derechos y obligaciones, así como su capital y reservas, valorados de acuerdo a los criterios de contabilidad generalmente aceptados.
 
+**SEGMENTACIÓN DE COOPERATIVAS DE AHORRO Y CRÉDITO SEGÚN SUS ACTIVOS**
+Que dentro de la segmentación de las cooperativas de ahorro y crédito existen los siguientes segmentos:
+- Segmento 1
+- Segmento 2
+- Segmento 3
+- Segmento 4
+- Segmento 5
+
+
 
 
